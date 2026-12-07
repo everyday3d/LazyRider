@@ -1,30 +1,36 @@
 # LazyRider
 
-Changes into your riding gear when you mount, and back when you get off. For WoW Forever.
+## OHHHHH! YOU GOT ON THE HORSE WITH YOUR CARROT STILL IN THE BAG!! AGAIN!!
 
-- Every slot, not just trinkets: head to feet, rings, trinkets and weapons
-- Finds your mount-speed gear by itself: trinkets such as Carrot on a Stick, and enchants such as Mithril Spurs or riding gloves
-- Choose your own: drop any item on a slot to wear it while riding, or right-click a slot to leave it alone
-- Things that only work in some places (like The Desert Rose in deserts) are only worn there
-- Your own gear comes back when you dismount, even after a reload
-- Gear cannot be changed in a fight, so it waits until the fight is over
-- It never puts on an item that would ask to bind by itself
-- Flight paths do not count as riding
+For WoW Forever. LazyRider **CHANGES YOUR GEAR WHEN YOU MOUNT** and **CHANGES IT BACK WHEN YOU GET OFF!** You don't click ANYTHING! You just sit on the horse! AAAAHHHHH!
 
-## Commands
+## WHAT IT DOES!!
 
-| Command | What it does |
+- **EVERY SLOT!** Not just trinkets! Head! Feet! Rings! Weapons! THE WHOLE OUTFIT!
+- **IT FINDS THE FAST STUFF BY ITSELF!** Carrot on a Stick! Mithril Spurs! Riding gloves! You forgot you had them! IT DIDN'T!
+- **PICK YOUR OWN!** Drop any item on a slot and you'll ride in it! Right-click a slot and it KEEPS ITS HANDS OFF!
+- **DESERT TRINKETS IN THE DESERT!** The Desert Rose works in deserts! NOT ELWYNN FOREST! THERE'S TREES THERE!
+- **YOU GET YOUR OWN STUFF BACK!** Even after a reload! No more fighting an ogre in your RIDING PANTS!
+- **IN A FIGHT IT WAITS!** The game won't let anybody change gear in combat, so it changes the SECOND the fight's over!
+- **IT NEVER BINDS YOUR STUFF BY ITSELF!** That item you were going to SELL? IT STAYS IN THE BAG!
+- **FLIGHT PATHS DON'T COUNT!** The BIRD is doing the work! OH! OHHH!
+
+## COMMANDS!!
+
+| Type this | And THIS happens |
 | --- | --- |
-| `/rider` | open or close your riding set |
-| `/rider on`, `/rider off` | turn the swapping on or off |
+| `/rider` | your riding set opens (or closes!) |
+| `/rider on`, `/rider off` | the swapping goes ON! Or OFF! |
 | `/rider options` | the settings page |
 
-## Install
+## PUT IT IN THE GAME!!
 
-Download the zip from the Releases page and unzip it into `World of Warcraft\_forever_\Interface\AddOns`, then restart the game.
+1. Download the zip from the [Releases page](https://github.com/everyday3d/LazyRider/releases)!
+2. Unzip it into `World of Warcraft\_forever_\Interface\AddOns`!
+3. **RESTART THE GAME!** Not reload! RESTART!!
 
-## Want the whole package?
+## WANT THE WHOLE PACKAGE?!
 
-[Forever Lazy](https://www.curseforge.com/wow/addons/foreverlazy) has this riding set built in, along with its arrow, quest map, bags and much more. With both installed, LazyRider stays out of the way.
+[**Forever Lazy**](https://www.curseforge.com/wow/addons/foreverlazy) has this riding set built in, PLUS an arrow, a quest map, bags and a whole lot MORE! Got both? LazyRider steps aside like a gentleman. A VERY LOUD gentleman!
 
-Please report anything that looks wrong.
+Something look wrong? **REPORT IT!!**
