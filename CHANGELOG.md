@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1 - IT HAS A FACE NOW!!
+
+New
+- **A LOGO! A SLEEPING HORSE WITH A CARROT ON A STICK!** It's your addon list icon too! AAAAHHHHH!
+
 ## 0.1.0 - THE FIRST ONE!! OHHHHH!
 
 New
