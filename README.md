@@ -1,8 +1,12 @@
 # LazyRider
 
+<img src="https://raw.githubusercontent.com/everyday3d/LazyRider/main/docs/logo.png" width="220" alt="LazyRider logo: a dozing horse with a carrot on a stick">
+
 ## OHHHHH! YOU GOT ON THE HORSE WITH YOUR CARROT STILL IN THE BAG!! AGAIN!!
 
 For WoW Forever. LazyRider **CHANGES YOUR GEAR WHEN YOU MOUNT** and **CHANGES IT BACK WHEN YOU GET OFF!** You don't click ANYTHING! You just sit on the horse! AAAAHHHHH!
+
+![The riding set window](https://raw.githubusercontent.com/everyday3d/LazyRider/main/docs/riding-set.png)
 
 ## WHAT IT DOES!!
 
