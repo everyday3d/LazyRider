@@ -21,12 +21,14 @@ end
 function addon.GetDB() return db end
 
 local QUIET = "Forever Lazy is installed, so it looks after your riding set (/lazy options, Bags and items, Riding). LazyRider is staying out of the way."
-local HELP = "/rider opens your riding set. Also: /rider on, /rider off, /rider options"
+local HELP = "/rider opens your riding set. Also: /rider on, /rider off, /rider mount (your class mount quest), /rider options"
 
 local function Command(msg)
-    if addon.RideElsewhere and addon.RideElsewhere() then addon.Print(QUIET); return end
     if not db then addon.InitDB() end
     local cmd = (msg or ""):gsub("%s+", ""):lower()
+    -- class mount notes are LazyRider's own, so they work beside Forever Lazy too
+    if cmd == "mount" and addon.MountNotes then addon.MountNotes(true); return end
+    if addon.RideElsewhere and addon.RideElsewhere() then addon.Print(QUIET); return end
     if cmd == "" then
         if addon.RideWindow then addon.RideWindow() end
     elseif cmd == "on" then

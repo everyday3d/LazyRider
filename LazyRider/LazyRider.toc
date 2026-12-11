@@ -1,7 +1,7 @@
 ## Interface: 16001
 ## Title: LazyRider
 ## Notes: Changes into your riding set when you mount (trinkets, mount-speed gear and enchants, any slot) and back when you get off.
-## Version: 0.1.1
+## Version: 0.2.0
 ## Author: everyday3d
 ## License: GPL-3.0-or-later
 ## IconTexture: Interface\AddOns\LazyRider\media\icon
@@ -10,5 +10,6 @@
 
 Core.lua
 Carrot.lua
+ClassMount.lua
 UpdateCheck.lua
 Options.lua

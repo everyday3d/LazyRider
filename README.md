@@ -18,6 +18,8 @@ For WoW Forever. LazyRider **CHANGES YOUR GEAR WHEN YOU MOUNT** and **CHANGES IT
 - **IN A FIGHT IT WAITS!** The game won't let anybody change gear in combat, so it changes the SECOND the fight's over!
 - **IT NEVER BINDS YOUR STUFF BY ITSELF!** That item you were going to SELL? IT STAYS IN THE BAG!
 - **FLIGHT PATHS DON'T COUNT!** The BIRD is doing the work! OH! OHHH!
+- **DUEL?! YOUR REAL GEAR GOES ON RIGHT NOW!** Even in the saddle, before the countdown's done! The riding set comes back after!
+- **YOUR CLASS MOUNT!** Paladins and warlocks get told at 40 and 60 where the Warhorse, Felsteed, Charger or Dreadsteed quest starts! ONCE! Not every five minutes like your mother!
 
 ## COMMANDS!!
 
@@ -25,6 +27,7 @@ For WoW Forever. LazyRider **CHANGES YOUR GEAR WHEN YOU MOUNT** and **CHANGES IT
 | --- | --- |
 | `/rider` | your riding set opens (or closes!) |
 | `/rider on`, `/rider off` | the swapping goes ON! Or OFF! |
+| `/rider mount` | where your class mount quest starts (or how long you've got to wait!) |
 | `/rider options` | the settings page |
 
 ## PUT IT IN THE GAME!!

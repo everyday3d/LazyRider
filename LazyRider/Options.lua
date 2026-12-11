@@ -23,7 +23,14 @@ panel:SetScript("OnShow", function()
     open:SetSize(220, 24)
     open:SetText("Open my riding set")
     open:SetScript("OnClick", function() addon.Command("") end)
-    if addon.UpdateRow then addon.UpdateRow(panel, 16, -132, 440) end
+    local tips = CreateFrame("CheckButton", nil, panel, "UICheckButtonTemplate")
+    tips:SetPoint("TOPLEFT", 12, -126)
+    local tipsText = tips.Text or tips.text or panel:CreateFontString(nil, "ARTWORK", "GameFontHighlight")
+    if not (tips.Text or tips.text) then tipsText:SetPoint("LEFT", tips, "RIGHT", 2, 0) end
+    tipsText:SetText("Tell me when my class mount quest opens (paladins and warlocks, levels 40 and 60)")
+    tips:SetChecked((addon.GetDB() or addon.InitDB()).mountTips ~= false)
+    tips:SetScript("OnClick", function(self) addon.GetDB().mountTips = self:GetChecked() and true or false end)
+    if addon.UpdateRow then addon.UpdateRow(panel, 16, -168, 440) end
 end)
 
 local category

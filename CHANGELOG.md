@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.0 - DUELS AND HORSES! THE GOOD STUFF!!
+
+New
+- **YOUR GEAR COMES BACK THE SECOND YOU GET OFF!** No more waiting around in your spurs while a mob chews on you!
+- **DUELS!** Somebody asks you for a duel and your real gear goes on RIGHT NOW, even in the saddle! The riding set comes back when it's over! OHHHHH!
+- **CLASS MOUNT REMINDERS!** Paladins and warlocks get told at level 40 and 60 where their Warhorse, Felsteed, Charger or Dreadsteed quest starts! Once per character, and never again once you've got it!
+- **/rider mount** tells you again, or how long you've got to wait! There's a box in the options to turn the reminders off!
+
 ## 0.1.1 - IT HAS A FACE NOW!!
 
 New
