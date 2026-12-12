@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.1 - GET THAT CARROT OFF!!
+
+Fixed
+- **IT COMES OFF!** A mount trinket that was already on when you mounted would STAY ON after you got off! FOREVER! Now your own trinket goes right back!
+
 ## 0.2.0 - DUELS AND HORSES! THE GOOD STUFF!!
 
 New
