@@ -33,6 +33,10 @@ For WoW Forever. LazyRider **CHANGES YOUR GEAR WHEN YOU MOUNT** and **CHANGES IT
 2. Unzip it into `World of Warcraft\_forever_\Interface\AddOns`!
 3. **RESTART THE GAME!** Not reload! RESTART!!
 
+## Something not working?
+
+Type `/rider why` in chat. It prints your version and any errors from this addon since you logged in. Get on your mount first, then type it: it says why each piece of your riding set did or did not go on. Screenshot the lines and send them with your report.
+
 ## WANT THE WHOLE PACKAGE?!
 
 [**Forever Lazy**](https://www.curseforge.com/wow/addons/foreverlazy) has this riding set built in, PLUS an arrow, a quest map, bags and a whole lot MORE! Got both? LazyRider steps aside like a gentleman. A VERY LOUD gentleman!

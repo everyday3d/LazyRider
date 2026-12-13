@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.2 - WHY DIDN'T IT GO ON?!
+
+Fully restart the game after updating (this version adds a new file).
+
+New
+- **ASK IT!** Get on your mount and type `/rider why`! Slot by slot it TELLS you: not carrying it, wrong area, IN COMBAT, would bind, or the game said NO! AAAAHHHHH!
+
 ## 0.2.1 - GET THAT CARROT OFF!!
 
 Fixed
