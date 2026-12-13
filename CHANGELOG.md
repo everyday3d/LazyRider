@@ -1,11 +1,11 @@
 # Changelog
 
-## 0.2.2 - WHY DIDN'T IT GO ON?!
+## 0.2.2 - debug command
 
 Fully restart the game after updating (this version adds a new file).
 
 New
-- **ASK IT!** Get on your mount and type `/rider why`! Slot by slot it TELLS you: not carrying it, wrong area, IN COMBAT, would bind, or the game said NO! AAAAHHHHH!
+- **Debug command:** get on your mount and type `/rider why`. It says, slot by slot, why something did not go on: not carried, wrong area, in combat, would bind, or refused by the game.
 
 ## 0.2.1 - GET THAT CARROT OFF!!
 
