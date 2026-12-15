@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.3
+
+Fully restart the game after updating.
+
+New
+- **WHAT'S NEW, RIGHT THERE IN CHAT!** OHHHHH! Update, log in, and it TELLS you what changed! ONCE!
+
 ## 0.2.2 - debug command
 
 Fully restart the game after updating (this version adds a new file).
