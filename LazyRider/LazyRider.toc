@@ -1,14 +1,15 @@
 ## Interface: 16001
 ## Title: LazyRider
 ## Notes: Changes into your riding set when you mount (trinkets, mount-speed gear and enchants, any slot) and back when you get off.
-## Version: 0.2.3
-## X-Whats-New: 0.2.3 | WHAT'S NEW now shows up RIGHT HERE in chat! OHHHHH!
+## Version: 0.2.4
+## X-Whats-New: 0.2.4 | ONE WHAT'S NEW WINDOW FOR ALL MY ADDONS! Type /rider new to open it. Restart the game.
 ## Author: everyday3d
 ## License: GPL-3.0-or-later
 ## IconTexture: Interface\AddOns\LazyRider\media\icon
 ## SavedVariables: LazyRiderDB, LazyRiderSeen
 ## OptionalDeps: ForeverLazy
 
+WhatsNew.lua
 Debug.lua
 Core.lua
 Carrot.lua

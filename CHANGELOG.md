@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.4
+
+Fully restart the game after updating (this version adds a new file).
+
+### New
+- **ONE WHAT'S NEW WINDOW FOR ALL OF MY ADDONS!** OHHHH! After an update it opens by itself, lists every addon you have with its logo, and you can open it any time with `/rider new`.
+- A shout out to the guild Leave it to Cleaver.
+
 ## 0.2.3
 
 Fully restart the game after updating.
