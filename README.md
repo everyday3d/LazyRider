@@ -45,3 +45,9 @@ Type `/rider why` in chat. It prints your version and any errors from this addon
 [**Forever Lazy**](https://www.curseforge.com/wow/addons/foreverlazy) has this riding set built in, PLUS an arrow, a quest map, bags and a whole lot MORE! Got both? LazyRider steps aside like a gentleman. A VERY LOUD gentleman!
 
 Something look wrong? **REPORT IT!!**
+
+## Get BoxerUI
+
+[![BoxerUI: the all-in-one UI](https://raw.githubusercontent.com/everyday3d/BoxerUI/main/art/header.png)](https://www.curseforge.com/wow/addons/boxerui)
+
+**[BoxerUI](https://www.curseforge.com/wow/addons/boxerui)** is our all-in-one UI: one download, one glass look, one very good boxer.
