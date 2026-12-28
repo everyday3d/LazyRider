@@ -1,6 +1,9 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.3.1", changes = {
+        "Rounder corners on windows, buttons and panels, and switches where there were still tick boxes.",
+    } },
     { version = "0.3.0", changes = {
         "The options page has a new look: a title band, a switch for each setting and teal buttons.",
         "Fully quit and restart the game after updating (there is a new file).",
@@ -34,13 +37,5 @@ ns.NewsData = {
     { version = "0.1.1", changes = {
         "New",
         "A LOGO! A SLEEPING HORSE WITH A CARROT ON A STICK! It's your addon list icon too! AAAAHHHHH!",
-    } },
-    { version = "0.1.0", changes = {
-        "New",
-        "A RIDING SET FOR EVERY SLOT! It goes on when you mount and comes off when you get down!",
-        "IT FINDS YOUR FAST GEAR! Mount trinkets, spurs, riding gloves and anything else that says mount speed!",
-        "PICK YOUR OWN by dropping an item on a slot, or right-click a slot to leave it ALONE!",
-        "PLACE-ONLY ITEMS are only worn where they work!",
-        "YOUR OWN GEAR COMES BACK! Even after a reload! AAAAHHHHH!",
     } },
 }
